@@ -18,7 +18,7 @@ cv:
         end_date: present
         score: ""
 
-      - institution: ENS Paris-Saclay 
+      - institution: ENS Paris-Saclay
         location: Saclay, France
         area: Applied Mathematics
         studyType: M.S. MVA (mathematics, vision and machine learning)
@@ -98,9 +98,9 @@ cv:
 
       - name: English
         summary: "Fluent"
-      
+
       - name: Spanish
         summary: "Conversational"
-      
+
       - name: German
         summary: "Basic"
