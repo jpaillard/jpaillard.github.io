@@ -3,8 +3,6 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  This webpage is under construction.<br><br>
-  
   PhD candidate @ Roche and 
   <a href='https://team.inria.fr/mind/'>Inria MIND</a>. 
 
